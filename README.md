@@ -1,4 +1,4 @@
-![Leetcode Stats](https://leetcard.jacoblin.cool/ConstReznikov)
+![Leetcode Stats](https://leetcode.card.workers.dev/ConstReznikov?theme=auto)
 ![Codewars](https://github.r2v.ch/codewars?user=ConstReznikov&stroke=black)
 <!--
 **himynameisK/himynameisK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
